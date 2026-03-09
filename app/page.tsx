@@ -177,6 +177,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t border-white/5 px-6 py-10 text-center text-sm text-gray-500">
         <p>© 2026 RivalPulse · <Link href="/privacy" className="hover:text-gray-300">Privacy</Link> · <Link href="/terms" className="hover:text-gray-300">Terms</Link></p>
+        <p className="mt-2 text-xs text-gray-600">RivalPulse is a product of Cool Earth Investments LLC · 135 W Sunrise Ave, Coral Gables, FL 33133</p>
       </footer>
     </div>
   );
